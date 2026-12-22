@@ -1,5 +1,5 @@
 # Nexlevr-Meta-Ad-Copy-Set
-AI-assisted Meta ad copy and creative designs for Nexlevr AI Studio, created using ChatGPT and Canva AI
+AI-assisted Meta ad copy and creative designs for @Nexlevr AI Studio, created using ChatGPT and Canva AI
 
 ## Quest 2 – Meta Ad Copy Set 🚀
 
